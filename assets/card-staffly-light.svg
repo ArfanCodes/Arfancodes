@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="200" viewBox="0 0 430 200" role="img" aria-label="Staffly: Attendance and leave platform for schools, running daily on biometric devices">
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+
+.frame { fill: #ffffff; stroke: #d1d9e0; stroke-width: 1.2; }
+.aw   { font-size: 13px; font-weight: 600; fill: #0f766e; }
+.nm   { font-size: 26px; font-weight: 700; fill: #1f2328; letter-spacing: -.4px; }
+.ds   { font-size: 14.5px; fill: #59636e; }
+.st   { font-size: 13px; fill: #1f2328; opacity: .8; }
+.sep  { stroke: #d1d9e0; }
+.g    { fill: none; stroke: #0f766e; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.draw { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); animation: draw 5s ease-in-out infinite; }
+.d1 { animation-delay: .5s; } .d2 { animation-delay: .9s; } .tick { animation-delay: 1.4s; }
+@keyframes draw { 0% { stroke-dashoffset: var(--len); } 30%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: var(--len); } }
+.salt { fill: #d1d9e0; animation: blink 3s ease-in-out infinite; } .s2 { animation-delay: .6s; } .s3 { animation-delay: 1.2s; }
+@keyframes blink { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+.seal { fill: #0f766e; opacity: 0; animation: pop 5s ease-in-out infinite; animation-delay: .6s; }
+.hand { transform-origin: 32px 34px; animation: spin 5s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.dot { fill: #0f766e; }
+.endp { opacity: 0; animation: pop 5s ease-in-out infinite; }
+@keyframes pop { 0%, 28% { opacity: 0; } 34%, 85% { opacity: 1; } 100% { opacity: 0; } }
+.step { fill: #ffffff; stroke: #0f766e; stroke-width: 2.2; animation: fillstep 4.5s step-end infinite; }
+.st2 { animation-delay: .9s; } .st3 { animation-delay: 1.8s; }
+@keyframes fillstep { 0% { fill: #0f766e; } 70% { fill: #ffffff; } }
+.ripple { fill: none; stroke: #0f766e; stroke-width: 1.5; transform-origin: 32px 56px; animation: ripple 2.4s ease-out infinite; }
+@keyframes ripple { from { transform: scale(.6); opacity: 1; } to { transform: scale(3.2); opacity: 0; } }
+.wave { animation: roll 3s linear infinite; } .w2 { animation-duration: 4.5s; opacity: .6; }
+@keyframes roll { to { transform: translateX(56px); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .draw { stroke-dashoffset: 0; } .endp, .seal { opacity: 1; } .step { fill: #0f766e; } }
+</style>
+<rect class="frame" x="1" y="1" width="428" height="198" rx="10"/>
+<text x="24" y="33" class="aw">Co-founder, in production</text>
+<text x="24" y="72" class="nm">Staffly</text>
+<text x="24" y="102" class="ds">Attendance and leave platform for schools,</text>
+<text x="24" y="122" class="ds">running daily on biometric devices</text>
+<line class="sep" x1="24" y1="146" x2="406" y2="146"/>
+<text x="24" y="174" class="st">TypeScript · React · Node · Azure SQL</text>
+<g transform="translate(342 14)">
+<circle class="g" cx="32" cy="34" r="24"/>
+<line class="g hand" x1="32" y1="34" x2="32" y2="18"/>
+<line class="g" x1="32" y1="34" x2="42" y2="34"/>
+<path class="g draw tick" style="--len:30" d="M44 52 l6 6 l12 -14"/></g>
+</svg>

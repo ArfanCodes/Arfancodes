@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="200" viewBox="0 0 430 200" role="img" aria-label="Lavan Mitra: Voice-first crop advice for salt-affected farms, in 11 Indian languages, with ML yield estimates">
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+
+.frame { fill: #ffffff; stroke: #d1d9e0; stroke-width: 1.2; }
+.aw   { font-size: 13px; font-weight: 600; fill: #b7791f; }
+.nm   { font-size: 26px; font-weight: 700; fill: #1f2328; letter-spacing: -.4px; }
+.ds   { font-size: 14.5px; fill: #59636e; }
+.st   { font-size: 13px; fill: #1f2328; opacity: .8; }
+.sep  { stroke: #d1d9e0; }
+.g    { fill: none; stroke: #0f766e; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.draw { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); animation: draw 5s ease-in-out infinite; }
+.d1 { animation-delay: .5s; } .d2 { animation-delay: .9s; } .tick { animation-delay: 1.4s; }
+@keyframes draw { 0% { stroke-dashoffset: var(--len); } 30%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: var(--len); } }
+.salt { fill: #d1d9e0; animation: blink 3s ease-in-out infinite; } .s2 { animation-delay: .6s; } .s3 { animation-delay: 1.2s; }
+@keyframes blink { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+.seal { fill: #0f766e; opacity: 0; animation: pop 5s ease-in-out infinite; animation-delay: .6s; }
+.hand { transform-origin: 32px 34px; animation: spin 5s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.dot { fill: #0f766e; }
+.endp { opacity: 0; animation: pop 5s ease-in-out infinite; }
+@keyframes pop { 0%, 28% { opacity: 0; } 34%, 85% { opacity: 1; } 100% { opacity: 0; } }
+.step { fill: #ffffff; stroke: #0f766e; stroke-width: 2.2; animation: fillstep 4.5s step-end infinite; }
+.st2 { animation-delay: .9s; } .st3 { animation-delay: 1.8s; }
+@keyframes fillstep { 0% { fill: #0f766e; } 70% { fill: #ffffff; } }
+.ripple { fill: none; stroke: #0f766e; stroke-width: 1.5; transform-origin: 32px 56px; animation: ripple 2.4s ease-out infinite; }
+@keyframes ripple { from { transform: scale(.6); opacity: 1; } to { transform: scale(3.2); opacity: 0; } }
+.wave { animation: roll 3s linear infinite; } .w2 { animation-duration: 4.5s; opacity: .6; }
+@keyframes roll { to { transform: translateX(56px); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .draw { stroke-dashoffset: 0; } .endp, .seal { opacity: 1; } .step { fill: #0f766e; } }
+</style>
+<rect class="frame" x="1" y="1" width="428" height="198" rx="10"/>
+<path transform="translate(24 22)" fill="none" stroke="#b7791f" stroke-width="1.6" stroke-linejoin="round" d="M3 0 h8 v4 a4 4 0 0 1 -8 0z M0 1 h3 M11 1 h3 M0 1 a3 3 0 0 0 3 4 M14 1 a3 3 0 0 1 -3 4 M7 8 v3 M4 12 h6"/><text x="44" y="33" class="aw">1st place, DATANYX'26</text>
+<text x="24" y="72" class="nm">Lavan Mitra</text>
+<text x="24" y="102" class="ds">Voice-first crop advice for salt-affected farms,</text>
+<text x="24" y="122" class="ds">in 11 Indian languages, with ML yield estimates</text>
+<line class="sep" x1="24" y1="146" x2="406" y2="146"/>
+<text x="24" y="174" class="st">Python · scikit-learn · Sarvam AI · Azure</text>
+<g transform="translate(342 14)">
+<path class="g draw" style="--len:60" d="M32 58 V30"/>
+<path class="g draw d1" style="--len:50" d="M32 40 C20 40 14 32 14 22 C26 22 32 30 32 40"/>
+<path class="g draw d2" style="--len:50" d="M32 32 C44 32 50 24 50 14 C38 14 32 22 32 32"/>
+<path class="g" d="M10 58 H54"/>
+<rect class="salt s1" x="14" y="61" width="5" height="5" transform="rotate(45 16.5 63.5)"/>
+<rect class="salt s2" x="30" y="62" width="4" height="4" transform="rotate(45 32 64)"/>
+<rect class="salt s3" x="44" y="61" width="5" height="5" transform="rotate(45 46.5 63.5)"/></g>
+</svg>
