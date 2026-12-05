@@ -242,7 +242,7 @@ def wins(t):
     body = []
     for i, (event, org, date, proj, place) in enumerate(WINS):
         win = place == 1
-        bh = {1: 176, 2: 124, 3: 100}[place]
+        bh = 176 if win else 124
         x = 8 + i * (bw + gap)
         top = ground - bh
         cx = x + bw / 2
