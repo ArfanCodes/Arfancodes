@@ -26,7 +26,7 @@ def svg(w, h, label, style, body):
 LINES = [
     "Full stack developer. TypeScript, Python, React, Azure",
     "Co-founder of Staffly, attendance software for schools",
-    "DATANYX'26 winner. Final year IT at MJCET, Hyderabad",
+    "Four hackathon podiums. Final year IT at MJCET, Hyderabad",
 ]
 CYCLE = 12
 
@@ -123,7 +123,7 @@ GLYPHS = {
 }
 
 CARDS_ALL = [
-    dict(slug="lavan-mitra", glyph="seedling", award="1st place, DATANYX'26", win=True, name="Lavan Mitra",
+    dict(slug="lavan-mitra", glyph="seedling", award="3rd place, DATANYX'26", name="Lavan Mitra",
          desc=["Voice-first crop advice for salt-affected farms,", "in 11 Indian languages, with ML yield estimates"],
          stack="Python · scikit-learn · Sarvam AI · Azure"),
     dict(slug="staffly", glyph="clock", award="Co-founder, in production", name="Staffly",
@@ -225,12 +225,15 @@ WINS = [
     ("Envisage", "IEEE CIS", "Jul 2025", "SwiftBytes", 2),
     ("DataNyx", "AWS Cloud Club", "Nov 2025", "Peso", 2),
     ("HackPrix Season 3", "Lords Institute (LIET)", "Jun 2026", "", 2),
-    ("DATANYX'26", "MJCET", "Nov 2026", "Lavan Mitra", 1),
+    ("DATANYX'26", "MJCET", "Nov 2026", "Lavan Mitra", 3),
 ]
 
 
+PLACE = {1: "Winner", 2: "2nd place", 3: "3rd place"}
+
+
 def wins(t):
-    """A podium: one block per hackathon, height by place, medal on top. The win is the tallest."""
+    """A podium: one block per hackathon, height by place, medal on top. A win, if any, is the tallest."""
     w, h, ground = 880, 290, 248
     n = len(WINS)
     gap = 18
@@ -239,12 +242,12 @@ def wins(t):
     body = []
     for i, (event, org, date, proj, place) in enumerate(WINS):
         win = place == 1
-        bh = 176 if win else 124
+        bh = {1: 176, 2: 124, 3: 100}[place]
         x = 8 + i * (bw + gap)
         top = ground - bh
         cx = x + bw / 2
         d = 0.25 + i * 0.3
-        medal = t["gold"] if win else silver
+        medal = t["gold"] if win else (silver if place == 2 else "#c08457")
         cls = "blk win" if win else "blk"
         body.append(f'<g class="rise" style="animation-delay:{d:.2f}s">'
                     f'<rect class="{cls}" x="{x:.1f}" y="{top}" width="{bw:.1f}" height="{bh}" rx="6"/>'
@@ -261,7 +264,7 @@ def wins(t):
                     f'<text x="{cx:.1f}" y="{my + 6.5}" text-anchor="middle" class="num" fill="{silver_ink if not win else "#1f2328"}">{place}</text>'
                     '</g>')
         body.append(f'<text x="{x + 2:.1f}" y="{ground + 26}" class="dt{" wdt" if win else ""}" style="animation-delay:{d:.2f}s">'
-                    f'{"Winner" if win else "2nd place"} · {date}</text>')
+                    f'{PLACE[place]} · {date}</text>')
         if win:
             body.append(f'<path class="trophy" transform="translate({x + bw / 2 - 21:.1f} {top + 72}) scale(3)" '
                         'd="M3 0 h8 v4 a4 4 0 0 1 -8 0z M0 1 h3 M11 1 h3 M0 1 a3 3 0 0 0 3 4 M14 1 a3 3 0 0 1 -3 4 M7 8 v3 M4 12 h6"/>')
@@ -295,7 +298,7 @@ def wins(t):
 @keyframes pulse {{ from {{ transform: scale(1); opacity: .9; }} to {{ transform: scale(1.9); opacity: 0; }} }}
 @keyframes fall  {{ 0% {{ transform: translateY(0) rotate(0deg); opacity: 0; }} 10% {{ opacity: 1; }} 70% {{ opacity: 1; }} 100% {{ transform: translateY(66px) rotate(300deg); opacity: 0; }} }}
 """ + REDUCE.format(extra="")
-    label = "Hackathons: " + "; ".join(f"{'Winner' if p == 1 else '2nd place'}, {e} ({o}), {d}" + (f", with {pj}" if pj else "") for e, o, d, pj, p in WINS)
+    label = "Hackathons: " + "; ".join(f"{PLACE[p]}, {e} ({o}), {d}" + (f", with {pj}" if pj else "") for e, o, d, pj, p in WINS)
     return svg(w, h, label, style, "\n".join(body))
 
 

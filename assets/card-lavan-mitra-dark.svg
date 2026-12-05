@@ -3,7 +3,7 @@
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
 
 .frame { fill: #0d1117; stroke: #3d444d; stroke-width: 1.2; }
-.aw   { font-size: 13px; font-weight: 600; fill: #e3b341; }
+.aw   { font-size: 13px; font-weight: 600; fill: #2fb5a3; }
 .nm   { font-size: 26px; font-weight: 700; fill: #e6edf3; letter-spacing: -.4px; }
 .ds   { font-size: 14.5px; fill: #9198a1; }
 .st   { font-size: 13px; fill: #e6edf3; opacity: .8; }
@@ -30,7 +30,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .draw { stroke-dashoffset: 0; } .endp, .seal { opacity: 1; } .step { fill: #2fb5a3; } }
 </style>
 <rect class="frame" x="1" y="1" width="428" height="198" rx="10"/>
-<path transform="translate(24 22)" fill="none" stroke="#e3b341" stroke-width="1.6" stroke-linejoin="round" d="M3 0 h8 v4 a4 4 0 0 1 -8 0z M0 1 h3 M11 1 h3 M0 1 a3 3 0 0 0 3 4 M14 1 a3 3 0 0 1 -3 4 M7 8 v3 M4 12 h6"/><text x="44" y="33" class="aw">1st place, DATANYX'26</text>
+<text x="24" y="33" class="aw">3rd place, DATANYX'26</text>
 <text x="24" y="72" class="nm">Lavan Mitra</text>
 <text x="24" y="102" class="ds">Voice-first crop advice for salt-affected farms,</text>
 <text x="24" y="122" class="ds">in 11 Indian languages, with ML yield estimates</text>
