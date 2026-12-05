@@ -221,44 +221,82 @@ def toolbox(t):
 
 # ---------------------------------------------------------------- wins timeline
 WINS = [
-    ("Jul 2025", "2nd place", "Envisage, IEEE CIS", "SwiftBytes", False),
-    ("Nov 2025", "2nd place", "DataNyx, AWS Cloud Club", "Peso", False),
-    ("Jun 2026", "2nd place", "HackPrix Season 3, LIET", "", False),
-    ("Nov 2026", "Winner", "DATANYX'26, MJCET", "Lavan Mitra", True),
+    # event, organiser, date, project, place
+    ("Envisage", "IEEE CIS", "Jul 2025", "SwiftBytes", 2),
+    ("DataNyx", "AWS Cloud Club", "Nov 2025", "Peso", 2),
+    ("HackPrix Season 3", "Lords Institute (LIET)", "Jun 2026", "", 2),
+    ("DATANYX'26", "MJCET", "Nov 2026", "Lavan Mitra", 1),
 ]
 
 
 def wins(t):
-    w, h, y = 880, 170, 36
-    col = (w - 16) / len(WINS)
-    body = [f'<line class="track" x1="8" y1="{y}" x2="{w - 8}" y2="{y}"/>']
-    for i, (date, place, event, proj, win) in enumerate(WINS):
-        x = 8 + i * col + 10
-        d = .4 + i * .35
+    """A podium: one block per hackathon, height by place, medal on top. The win is the tallest."""
+    w, h, ground = 880, 290, 248
+    n = len(WINS)
+    gap = 18
+    bw = (w - 16 - gap * (n - 1)) / n
+    silver, silver_ink = ("#aab4bf", "#1f2328")
+    body = []
+    for i, (event, org, date, proj, place) in enumerate(WINS):
+        win = place == 1
+        bh = 176 if win else 124
+        x = 8 + i * (bw + gap)
+        top = ground - bh
+        cx = x + bw / 2
+        d = 0.25 + i * 0.3
+        medal = t["gold"] if win else silver
+        cls = "blk win" if win else "blk"
+        body.append(f'<g class="rise" style="animation-delay:{d:.2f}s">'
+                    f'<rect class="{cls}" x="{x:.1f}" y="{top}" width="{bw:.1f}" height="{bh}" rx="6"/>'
+                    f'<text x="{x + 16:.1f}" y="{top + 32}" class="ev{" wev" if win else ""}">{escape(event)}</text>'
+                    f'<text x="{x + 16:.1f}" y="{top + 52}" class="org">{escape(org)}</text>'
+                    + (f'<text x="{x + 16:.1f}" y="{ground - 18}" class="pj">{escape(proj)}</text>' if proj else "")
+                    + '</g>')
+        my = top - 30
+        ring = (f'<circle class="pulse" cx="{cx:.1f}" cy="{my}" r="19"/>' if win else "")
+        body.append(f'<g class="drop" style="animation-delay:{d + .45:.2f}s">'
+                    f'<path d="M{cx - 11:.1f} {my - 30} L{cx - 4:.1f} {my - 12} L{cx + 4:.1f} {my - 12} L{cx + 11:.1f} {my - 30}z" class="ribbon"/>'
+                    f'{ring}<circle cx="{cx:.1f}" cy="{my}" r="19" fill="{medal}"/>'
+                    f'<circle cx="{cx:.1f}" cy="{my}" r="14" fill="none" stroke="{t["card"]}" stroke-opacity=".55" stroke-width="1.5"/>'
+                    f'<text x="{cx:.1f}" y="{my + 6.5}" text-anchor="middle" class="num" fill="{silver_ink if not win else "#1f2328"}">{place}</text>'
+                    '</g>')
+        body.append(f'<text x="{x + 2:.1f}" y="{ground + 26}" class="dt{" wdt" if win else ""}" style="animation-delay:{d:.2f}s">'
+                    f'{"Winner" if win else "2nd place"} · {date}</text>')
         if win:
-            body.append(f'<circle class="ring" cx="{x + 7}" cy="{y}" r="7"/>')
-        body.append(f'<circle class="pt{" win" if win else ""}" style="animation-delay:{d:.2f}s" cx="{x + 7}" cy="{y}" r="7"/>')
-        body.append(f'<g class="txt" style="animation-delay:{d + .1:.2f}s">'
-                    f'<text x="{x}" y="{y + 36}" class="dt">{date}</text>'
-                    f'<text x="{x}" y="{y + 64}" class="pl{" wpl" if win else ""}">{place}</text>'
-                    f'<text x="{x}" y="{y + 88}" class="ev">{escape(event)}</text>'
-                    + (f'<text x="{x}" y="{y + 110}" class="pj">{escape(proj)}</text>' if proj else "") + '</g>')
+            body.append(f'<path class="trophy" transform="translate({x + bw / 2 - 21:.1f} {top + 72}) scale(3)" '
+                        'd="M3 0 h8 v4 a4 4 0 0 1 -8 0z M0 1 h3 M11 1 h3 M0 1 a3 3 0 0 0 3 4 M14 1 a3 3 0 0 1 -3 4 M7 8 v3 M4 12 h6"/>')
+            # a little confetti over the winner, looping
+            for k in range(9):
+                fx = x + 18 + k * (bw - 36) / 8
+                col = [t["gold"], t["accent"], silver][k % 3]
+                body.append(f'<rect class="conf" style="animation-delay:{k * .37:.2f}s;animation-duration:{2.6 + (k % 4) * .35:.2f}s" '
+                            f'x="{fx:.1f}" y="-10" width="5" height="9" rx="1" fill="{col}"/>')
+    body.append(f'<line class="ground" x1="8" y1="{ground}" x2="{w - 8}" y2="{ground}"/>')
     style = f"""
-.track {{ stroke: {t['faint']}; stroke-width: 2; stroke-dasharray: 880; animation: draw 1.6s ease-out backwards; }}
-@keyframes draw {{ from {{ stroke-dashoffset: 880; }} to {{ stroke-dashoffset: 0; }} }}
-.pt {{ fill: {t['card']}; stroke: {t['accent']}; stroke-width: 2.5; animation: in .4s ease-out backwards; }}
-.pt.win {{ fill: {t['gold']}; stroke: {t['gold']}; }}
-.ring {{ fill: none; stroke: {t['gold']}; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: ring 2.2s 2s ease-out infinite; opacity: 0; }}
-@keyframes ring {{ from {{ transform: scale(1); opacity: .9; }} to {{ transform: scale(2.6); opacity: 0; }} }}
-.txt {{ animation: in .5s ease-out backwards; }}
-@keyframes in {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}
-.dt {{ font-size: 13px; fill: {t['muted']}; }}
-.pl {{ font-size: 20px; font-weight: 700; fill: {t['ink']}; }}
-.wpl {{ fill: {t['gold']}; }}
-.ev {{ font-size: 14px; fill: {t['ink']}; }}
-.pj {{ font-size: 13px; fill: {t['muted']}; }}
-""" + REDUCE.format(extra=".track { stroke-dashoffset: 0; } .pt, .txt { opacity: 1; }")
-    return svg(w, h, "Hackathon results: " + "; ".join(f"{p}, {e}, {d}" for d, p, e, _, _ in WINS), style, "\n".join(body))
+.blk {{ fill: {t['cell']}; stroke: {t['faint']}; stroke-width: 1.2; }}
+.blk.win {{ fill: {t['gold']}; fill-opacity: .14; stroke: {t['gold']}; }}
+.ev  {{ font-size: 17px; font-weight: 700; fill: {t['ink']}; }}
+.wev {{ fill: {t['gold']}; }}
+.org {{ font-size: 13px; fill: {t['muted']}; }}
+.pj  {{ font-size: 13.5px; font-weight: 600; fill: {t['ink']}; }}
+.dt  {{ font-size: 13px; fill: {t['muted']}; animation: fade .6s ease-out backwards; }}
+.num {{ font-size: 18px; font-weight: 800; }}
+.trophy {{ fill: none; stroke: {t['gold']}; stroke-width: .8; stroke-linejoin: round; stroke-linecap: round; opacity: .9; }}
+.wdt {{ fill: {t['gold']}; font-weight: 700; }}
+.ribbon {{ fill: {t['accent']}; opacity: .85; }}
+.ground {{ stroke: {t['faint']}; stroke-width: 2; }}
+.rise {{ transform-box: fill-box; transform-origin: 50% 100%; animation: rise .7s cubic-bezier(.2,.8,.2,1) backwards; }}
+.drop {{ animation: drop .7s cubic-bezier(.3,1.5,.5,1) backwards; }}
+.pulse {{ fill: none; stroke: {t['gold']}; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: pulse 2.4s 2.4s ease-out infinite; opacity: 0; }}
+.conf {{ opacity: 0; animation-name: fall; animation-timing-function: linear; animation-iteration-count: infinite; }}
+@keyframes rise  {{ from {{ transform: scaleY(0); }} to {{ transform: scaleY(1); }} }}
+@keyframes drop  {{ from {{ transform: translateY(-60px); opacity: 0; }} to {{ transform: none; opacity: 1; }} }}
+@keyframes fade  {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}
+@keyframes pulse {{ from {{ transform: scale(1); opacity: .9; }} to {{ transform: scale(1.9); opacity: 0; }} }}
+@keyframes fall  {{ 0% {{ transform: translateY(0) rotate(0deg); opacity: 0; }} 10% {{ opacity: 1; }} 70% {{ opacity: 1; }} 100% {{ transform: translateY(66px) rotate(300deg); opacity: 0; }} }}
+""" + REDUCE.format(extra="")
+    label = "Hackathons: " + "; ".join(f"{'Winner' if p == 1 else '2nd place'}, {e} ({o}), {d}" + (f", with {pj}" if pj else "") for e, o, d, pj, p in WINS)
+    return svg(w, h, label, style, "\n".join(body))
 
 
 for name, t in THEMES.items():

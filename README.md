@@ -19,7 +19,7 @@ I build products end to end, from the database to the screen people tap on, and 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/wins-dark.svg">
-  <img alt="Winner of DATANYX'26 with Lavan Mitra, plus 2nd place at HackPrix Season 3, DataNyx 2025 and Envisage 2025" src="./assets/wins-light.svg" width="100%">
+  <img alt="Hackathons: winner of DATANYX'26 with Lavan Mitra; 2nd place at HackPrix Season 3, DataNyx 2025 with Peso and Envisage 2025 with SwiftBytes" src="./assets/wins-light.svg" width="100%">
 </picture>
 
 ### Toolbox
