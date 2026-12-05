@@ -4,7 +4,7 @@
   <img alt="Mohammed Arfan" src="./assets/header-light.svg" width="100%">
 </picture>
 
-[arfaan.me](https://arfaan.me) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/mohammed-arfan56) &nbsp;·&nbsp; [Email](mailto:89268542+ArfanCodes@users.noreply.github.com)
+[arfaan.me](https://arfaan.me) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/mohammed-arfan56)
 
 I build products end to end, from the database to the screen people tap on, and I like shipping them to real users rather than leaving them as demos. Two of them, **[Staffly](https://staffly.missionlogs.com)** and **Shadan Office**, are used every day by a school and a college in Hyderabad. Others started at hackathons.
 
