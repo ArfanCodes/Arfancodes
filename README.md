@@ -6,7 +6,8 @@
 
 [arfan.in](https://arfan.in) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/mohammed-arfan56)
 
-I build products end to end, from the database to the screen people tap on, and I like shipping them to real users rather than leaving them as demos. Two of them, **[StaffLy](https://staffly.missionlogs.com)** and **Shadan Office**, are used every day by institutions across Hyderabad. Others started at hackathons.
+Final year IT at MJCET, Hyderabad. Founder of [StaffLy](https://staffly.missionlogs.com).
+I write software that schools and colleges here use every day.
 
 ### Things I've built
 
