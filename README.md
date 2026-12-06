@@ -29,6 +29,13 @@ I build products end to end, from the database to the screen people tap on, and 
   <img alt="Cloud security: Azure, Bicep IaC, GitHub Actions, RBAC, JWT auth, audit logging, firewall rules. Development: C, Python, TypeScript, React, React Native, Node.js, SQL" src="./assets/toolbox-light.svg" width="100%">
 </picture>
 
+### Education
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/education-dark.svg">
+  <img alt="B.E. Information Technology, Muffakham Jah College of Engineering and Technology, Hyderabad. Expected graduation May 2027." src="./assets/education-light.svg" width="100%">
+</picture>
+
 ### Around campus
 
-Technical Head of IEEE CIS MJCET, where I lead a team of 14. Previously a Cloud Core member of Google Developer Groups on Campus MJCET. B.E. Information Technology at Muffakham Jah College of Engineering and Technology, graduating May 2027.
+Technical Head of IEEE CIS MJCET, where I lead a team of 14. Previously a Cloud Core member of Google Developer Groups on Campus MJCET.

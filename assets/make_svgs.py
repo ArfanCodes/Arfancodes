@@ -302,10 +302,46 @@ def wins(t):
     return svg(w, h, label, style, "\n".join(body))
 
 
+
+EDU = dict(degree="B.E. Information Technology",
+           college="Muffakham Jah College of Engineering and Technology",
+           place="Hyderabad, India",
+           grad="May 2027")
+
+
+def education(t):
+    w, h = 880, 132
+    style = f"""
+.frame {{ fill: {t['card']}; stroke: {t['faint']}; stroke-width: 1.2; }}
+.dg  {{ font-size: 22px; font-weight: 700; fill: {t['ink']}; letter-spacing: -.3px; }}
+.cl  {{ font-size: 15px; fill: {t['ink']}; opacity: .85; }}
+.pl  {{ font-size: 13px; fill: {t['muted']}; }}
+.lb  {{ font-size: 13px; fill: {t['muted']}; }}
+.gr  {{ font-size: 24px; font-weight: 700; fill: {t['accent']}; }}
+.sep {{ stroke: {t['faint']}; }}
+.g   {{ fill: none; stroke: {t['accent']}; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }}
+.tassel {{ transform-box: view-box; transform-origin: 66px 50px; animation: swing 3.2s ease-in-out infinite; }}
+@keyframes swing {{ 0%, 100% {{ transform: rotate(-10deg); }} 50% {{ transform: rotate(12deg); }} }}
+""" + REDUCE.format(extra="")
+    body = f"""<rect class="frame" x="1" y="1" width="{w - 2}" height="{h - 2}" rx="10"/>
+<g transform="translate(0 6)">
+<path class="g" d="M20 50 L50 36 L80 50 L50 64 Z"/>
+<path class="g" d="M32 56 V72 C40 80 60 80 68 72 V56"/>
+<g class="tassel"><path class="g" d="M66 50 V72"/><circle cx="66" cy="75" r="3" fill="{t['accent']}"/></g>
+</g>
+<text x="108" y="50" class="dg">{escape(EDU['degree'])}</text>
+<text x="108" y="76" class="cl">{escape(EDU['college'])}</text>
+<text x="108" y="98" class="pl">{escape(EDU['place'])}</text>
+<line class="sep" x1="{w - 210}" y1="28" x2="{w - 210}" y2="{h - 28}"/>
+<text x="{w - 186}" y="56" class="lb">Expected graduation</text>
+<text x="{w - 186}" y="88" class="gr">{escape(EDU['grad'])}</text>"""
+    return svg(w, h, f"Education: {EDU['degree']}, {EDU['college']}, {EDU['place']}. Expected graduation {EDU['grad']}.", style, body)
+
 for name, t in THEMES.items():
     (OUT / f"header-{name}.svg").write_text(header(t), encoding="utf-8")
     (OUT / f"toolbox-{name}.svg").write_text(toolbox(t), encoding="utf-8")
     (OUT / f"wins-{name}.svg").write_text(wins(t), encoding="utf-8")
+    (OUT / f"education-{name}.svg").write_text(education(t), encoding="utf-8")
     for c in CARDS:
         (OUT / f"card-{c['slug']}-{name}.svg").write_text(card(c, t), encoding="utf-8")
 for old in OUT.glob("staffly-flow-*.svg"):
