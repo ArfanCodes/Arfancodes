@@ -25,7 +25,7 @@ def svg(w, h, label, style, body):
 # ---------------------------------------------------------------- header
 LINES = [
     "Full stack developer. TypeScript, Python, React, Azure",
-    "Co-founder of Staffly, attendance software for schools",
+    "Founder and founding engineer of StaffLy",
     "Four hackathon podiums. Final year IT at MJCET, Hyderabad",
 ]
 CYCLE = 12
@@ -126,8 +126,8 @@ CARDS_ALL = [
     dict(slug="lavan-mitra", glyph="seedling", award="3rd place, DATANYX'26", name="Lavan Mitra",
          desc=["Voice-first crop advice for salt-affected farms,", "in 11 Indian languages, with ML yield estimates"],
          stack="Python · scikit-learn · Sarvam AI · Azure"),
-    dict(slug="staffly", glyph="clock", award="Co-founder, in production", name="Staffly",
-         desc=["Attendance and leave platform for schools,", "running daily on biometric devices"],
+    dict(slug="staffly", glyph="clock", award="Founder, in production", name="StaffLy",
+         desc=["Attendance and leave for schools and colleges,", "running daily on biometric devices"],
          stack="TypeScript · React · Node · Azure SQL"),
     dict(slug="peso", glyph="chart", award="2nd place, DataNyx 2025", name="Peso",
          desc=["Personal finance app with AI risk scores", "and budget predictions from spending"],

@@ -6,12 +6,12 @@
 
 [arfan.in](https://arfan.in) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/mohammed-arfan56)
 
-I build products end to end, from the database to the screen people tap on, and I like shipping them to real users rather than leaving them as demos. Two of them, **[Staffly](https://staffly.missionlogs.com)** and **Shadan Office**, are used every day by a school and a college in Hyderabad. Others started at hackathons.
+I build products end to end, from the database to the screen people tap on, and I like shipping them to real users rather than leaving them as demos. Two of them, **[StaffLy](https://staffly.missionlogs.com)** and **Shadan Office**, are used every day by institutions across Hyderabad. Others started at hackathons.
 
 ### Things I've built
 
 <a href="https://lavan-mitra.azurewebsites.net"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-lavan-mitra-dark.svg"><img alt="Lavan Mitra" src="./assets/card-lavan-mitra-light.svg" width="49%"></picture></a>
-<a href="https://staffly.missionlogs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-staffly-dark.svg"><img alt="Staffly" src="./assets/card-staffly-light.svg" width="49%"></picture></a>
+<a href="https://staffly.missionlogs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-staffly-dark.svg"><img alt="StaffLy" src="./assets/card-staffly-light.svg" width="49%"></picture></a>
 <a href="https://shadanoffice.missionlogs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-shadan-office-dark.svg"><img alt="Shadan Office" src="./assets/card-shadan-office-light.svg" width="49%"></picture></a>
 <a href="https://github.com/ArfanCodes/Peso"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-peso-dark.svg"><img alt="Peso" src="./assets/card-peso-light.svg" width="49%"></picture></a>
 

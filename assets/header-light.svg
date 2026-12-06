@@ -26,7 +26,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <text x="8" y="86" class="name">Mohammed Arfan</text>
 <line class="rule" x1="10" y1="108" x2="130" y2="108"/>
 <clipPath id="cp0"><rect class="clip k0" x="8" y="118" width="640" height="40"/></clipPath><g class="ln v0" clip-path="url(#cp0)"><text x="8" y="146" class="sub">Full stack developer. TypeScript, Python, React, Azure</text></g>
-<clipPath id="cp1"><rect class="clip k1" x="8" y="118" width="640" height="40"/></clipPath><g class="ln v1" clip-path="url(#cp1)"><text x="8" y="146" class="sub">Co-founder of Staffly, attendance software for schools</text></g>
+<clipPath id="cp1"><rect class="clip k1" x="8" y="118" width="640" height="40"/></clipPath><g class="ln v1" clip-path="url(#cp1)"><text x="8" y="146" class="sub">Founder and founding engineer of StaffLy</text></g>
 <clipPath id="cp2"><rect class="clip k2" x="8" y="118" width="640" height="40"/></clipPath><g class="ln v2" clip-path="url(#cp2)"><text x="8" y="146" class="sub">Four hackathon podiums. Final year IT at MJCET, Hyderabad</text></g>
 <rect class="cell" style="animation-delay:0.00s" x="712" y="52" width="13" height="13" rx="3"/>
 <rect class="cell on" style="animation-delay:1.67s" x="730" y="52" width="13" height="13" rx="3"/>
