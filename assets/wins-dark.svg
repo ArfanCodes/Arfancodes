@@ -12,7 +12,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 .num { font-size: 18px; font-weight: 800; }
 .trophy { fill: none; stroke: #e3b341; stroke-width: .8; stroke-linejoin: round; stroke-linecap: round; opacity: .9; }
 .wdt { fill: #e3b341; font-weight: 700; }
-.ribbon { fill: #8ea4c4; opacity: .85; }
+.ribbon { fill: #5ec8ff; opacity: .85; }
 .ground { stroke: #2f3d56; stroke-width: 2; }
 .rise { transform-box: fill-box; transform-origin: 50% 100%; animation: rise .7s cubic-bezier(.2,.8,.2,1) backwards; }
 .drop { animation: drop .7s cubic-bezier(.3,1.5,.5,1) backwards; }

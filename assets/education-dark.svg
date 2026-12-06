@@ -7,9 +7,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 .cl  { font-size: 15px; fill: #e6edf3; opacity: .85; }
 .pl  { font-size: 13px; fill: #97a3b8; }
 .lb  { font-size: 13px; fill: #97a3b8; }
-.gr  { font-size: 24px; font-weight: 700; fill: #8ea4c4; }
+.gr  { font-size: 24px; font-weight: 700; fill: #5ec8ff; }
 .sep { stroke: #2f3d56; }
-.g   { fill: none; stroke: #8ea4c4; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.g   { fill: none; stroke: #5ec8ff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .tassel { transform-box: view-box; transform-origin: 66px 50px; animation: swing 3.2s ease-in-out infinite; }
 @keyframes swing { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(12deg); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; }  }
@@ -18,7 +18,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <g transform="translate(0 6)">
 <path class="g" d="M20 50 L50 36 L80 50 L50 64 Z"/>
 <path class="g" d="M32 56 V72 C40 80 60 80 68 72 V56"/>
-<g class="tassel"><path class="g" d="M66 50 V72"/><circle cx="66" cy="75" r="3" fill="#8ea4c4"/></g>
+<g class="tassel"><path class="g" d="M66 50 V72"/><circle cx="66" cy="75" r="3" fill="#5ec8ff"/></g>
 </g>
 <text x="108" y="50" class="dg">B.E. Information Technology</text>
 <text x="108" y="76" class="cl">Muffakham Jah College of Engineering and Technology</text>

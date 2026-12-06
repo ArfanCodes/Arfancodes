@@ -11,8 +11,8 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 THEMES = {
     # Slate blue taken from the profile photo background (#566a83 at the top to #0f1f39 at the bottom)
-    "light": dict(ink="#1f2328", muted="#56627a", faint="#c9d3e1", cell="#e8edf4", card="#f8fafc", accent="#3a4d6b", gold="#b7791f"),
-    "dark":  dict(ink="#e6edf3", muted="#97a3b8", faint="#2f3d56", cell="#1a2538", card="#0f1828", accent="#8ea4c4", gold="#e3b341"),
+    "light": dict(ink="#1f2328", muted="#56627a", faint="#c9d3e1", cell="#e8edf4", card="#f8fafc", accent="#0b6aa8", gold="#b7791f"),
+    "dark":  dict(ink="#e6edf3", muted="#97a3b8", faint="#2f3d56", cell="#1a2538", card="#0f1828", accent="#5ec8ff", gold="#e3b341"),
 }
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"
 REDUCE = "@media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} {extra} }}"
