@@ -2,8 +2,8 @@
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
 
-.lb { font-size: 14px; font-weight: 600; fill: #59636e; }
-.chip rect { fill: #eef1f4; stroke: #d1d9e0; stroke-width: 1; }
+.lb { font-size: 14px; font-weight: 600; fill: #56627a; }
+.chip rect { fill: #e8edf4; stroke: #c9d3e1; stroke-width: 1; }
 .chip text { font-size: 13.5px; fill: #1f2328; }
 .chip { animation: in .5s ease-out backwards; }
 @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }

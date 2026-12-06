@@ -2,32 +2,32 @@
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
 
-.frame { fill: #0d1117; stroke: #3d444d; stroke-width: 1.2; }
-.aw   { font-size: 13px; font-weight: 600; fill: #2fb5a3; }
+.frame { fill: #0f1828; stroke: #2f3d56; stroke-width: 1.2; }
+.aw   { font-size: 13px; font-weight: 600; fill: #8ea4c4; }
 .nm   { font-size: 26px; font-weight: 700; fill: #e6edf3; letter-spacing: -.4px; }
-.ds   { font-size: 14.5px; fill: #9198a1; }
+.ds   { font-size: 14.5px; fill: #97a3b8; }
 .st   { font-size: 13px; fill: #e6edf3; opacity: .8; }
-.sep  { stroke: #3d444d; }
-.g    { fill: none; stroke: #2fb5a3; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.sep  { stroke: #2f3d56; }
+.g    { fill: none; stroke: #8ea4c4; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .draw { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); animation: draw 5s ease-in-out infinite; }
 .d1 { animation-delay: .5s; } .d2 { animation-delay: .9s; } .tick { animation-delay: 1.4s; }
 @keyframes draw { 0% { stroke-dashoffset: var(--len); } 30%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: var(--len); } }
-.salt { fill: #3d444d; animation: blink 3s ease-in-out infinite; } .s2 { animation-delay: .6s; } .s3 { animation-delay: 1.2s; }
+.salt { fill: #2f3d56; animation: blink 3s ease-in-out infinite; } .s2 { animation-delay: .6s; } .s3 { animation-delay: 1.2s; }
 @keyframes blink { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
-.seal { fill: #2fb5a3; opacity: 0; animation: pop 5s ease-in-out infinite; animation-delay: .6s; }
+.seal { fill: #8ea4c4; opacity: 0; animation: pop 5s ease-in-out infinite; animation-delay: .6s; }
 .hand { transform-origin: 32px 34px; animation: spin 5s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
-.dot { fill: #2fb5a3; }
+.dot { fill: #8ea4c4; }
 .endp { opacity: 0; animation: pop 5s ease-in-out infinite; }
 @keyframes pop { 0%, 28% { opacity: 0; } 34%, 85% { opacity: 1; } 100% { opacity: 0; } }
-.step { fill: #0d1117; stroke: #2fb5a3; stroke-width: 2.2; animation: fillstep 4.5s step-end infinite; }
+.step { fill: #0f1828; stroke: #8ea4c4; stroke-width: 2.2; animation: fillstep 4.5s step-end infinite; }
 .st2 { animation-delay: .9s; } .st3 { animation-delay: 1.8s; }
-@keyframes fillstep { 0% { fill: #2fb5a3; } 70% { fill: #0d1117; } }
-.ripple { fill: none; stroke: #2fb5a3; stroke-width: 1.5; transform-origin: 32px 56px; animation: ripple 2.4s ease-out infinite; }
+@keyframes fillstep { 0% { fill: #8ea4c4; } 70% { fill: #0f1828; } }
+.ripple { fill: none; stroke: #8ea4c4; stroke-width: 1.5; transform-origin: 32px 56px; animation: ripple 2.4s ease-out infinite; }
 @keyframes ripple { from { transform: scale(.6); opacity: 1; } to { transform: scale(3.2); opacity: 0; } }
 .wave { animation: roll 3s linear infinite; } .w2 { animation-duration: 4.5s; opacity: .6; }
 @keyframes roll { to { transform: translateX(56px); } }
-@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .draw { stroke-dashoffset: 0; } .endp, .seal { opacity: 1; } .step { fill: #2fb5a3; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .draw { stroke-dashoffset: 0; } .endp, .seal { opacity: 1; } .step { fill: #8ea4c4; } }
 </style>
 <rect class="frame" x="1" y="1" width="428" height="198" rx="10"/>
 <text x="24" y="33" class="aw">Founder, in production</text>

@@ -10,8 +10,9 @@ OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "assets")
 OUT.mkdir(parents=True, exist_ok=True)
 
 THEMES = {
-    "light": dict(ink="#1f2328", muted="#59636e", faint="#d1d9e0", cell="#eef1f4", card="#ffffff", accent="#0f766e", gold="#b7791f"),
-    "dark":  dict(ink="#e6edf3", muted="#9198a1", faint="#3d444d", cell="#1c2128", card="#0d1117", accent="#2fb5a3", gold="#e3b341"),
+    # Slate blue taken from the profile photo background (#566a83 at the top to #0f1f39 at the bottom)
+    "light": dict(ink="#1f2328", muted="#56627a", faint="#c9d3e1", cell="#e8edf4", card="#f8fafc", accent="#3a4d6b", gold="#b7791f"),
+    "dark":  dict(ink="#e6edf3", muted="#97a3b8", faint="#2f3d56", cell="#1a2538", card="#0f1828", accent="#8ea4c4", gold="#e3b341"),
 }
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"
 REDUCE = "@media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} {extra} }}"
