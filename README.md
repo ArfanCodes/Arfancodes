@@ -6,13 +6,13 @@
 
 [arfan.in](https://arfan.in) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/mohammed-arfan56)
 
-Final year IT at MJCET, Hyderabad. Founder of [StaffLy](https://staffly.missionlogs.com).
+Final year IT at MJCET, Hyderabad. Founder of [StaffLy](https://schools.missionlogs.com).
 I write software that schools and colleges here use every day.
 
 ### Things I've built
 
 <a href="https://lavan-mitra.azurewebsites.net"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-lavan-mitra-dark.svg"><img alt="Lavan Mitra" src="./assets/card-lavan-mitra-light.svg" width="49%"></picture></a>
-<a href="https://staffly.missionlogs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-staffly-dark.svg"><img alt="StaffLy" src="./assets/card-staffly-light.svg" width="49%"></picture></a>
+<a href="https://schools.missionlogs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-staffly-dark.svg"><img alt="StaffLy" src="./assets/card-staffly-light.svg" width="49%"></picture></a>
 <a href="https://shadanoffice.missionlogs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-shadan-office-dark.svg"><img alt="Shadan Office" src="./assets/card-shadan-office-light.svg" width="49%"></picture></a>
 <a href="https://github.com/ArfanCodes/Peso"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-peso-dark.svg"><img alt="Peso" src="./assets/card-peso-light.svg" width="49%"></picture></a>
 
