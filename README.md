@@ -6,8 +6,8 @@
 
 [arfan.in](https://arfan.in) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/mohammed-arfan56)
 
-Final year IT at MJCET, Hyderabad. Founder of [StaffLy](https://schools.missionlogs.com).
-I write software that schools and colleges here use every day.
+Full stack developer in my final year of IT at MJCET, Hyderabad.
+I've worked on [StaffLy](https://schools.missionlogs.com) and [Shadan Office](https://shadanoffice.missionlogs.com), web software that schools and colleges here use every day.
 
 ### Things I've built
 
