@@ -6,8 +6,8 @@
 
 [arfan.in](https://arfan.in) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/mohammed-arfan56)
 
-Full stack developer in my final year of IT at MJCET, Hyderabad.
-I've worked on [StaffLy](https://schools.missionlogs.com) and [Shadan Office](https://shadanoffice.missionlogs.com), web software that schools and colleges here use every day.
+Product developer in my final year of IT at MJCET, Hyderabad.
+I work on [StaffLy](https://schools.missionlogs.com) and [Shadan Office](https://shadanoffice.missionlogs.com), web software that schools and colleges here use every day. My part is working out what the staff need, designing it, testing it and getting it live on Azure. I'm also working on my Java.
 
 ### Things I've built
 
@@ -20,14 +20,14 @@ I've worked on [StaffLy](https://schools.missionlogs.com) and [Shadan Office](ht
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/wins-dark.svg">
-  <img alt="Hackathons: 2nd place at Envisage 2025 with SwiftBytes, DataNyx 2025 with Peso and HackPrix Season 3; 3rd place at DATANYX'26 with Lavan Mitra" src="./assets/wins-light.svg" width="100%">
+  <img alt="Hackathons: 2nd place at Envisage 2025 with SwiftBytes, DataNyx 2025 with Peso and HackPrix Season 3; 3rd place at DataNyx 2026 with Lavan Mitra" src="./assets/wins-light.svg" width="100%">
 </picture>
 
 ### Toolbox
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg">
-  <img alt="Cloud security: Azure, Bicep IaC, GitHub Actions, RBAC, JWT auth, audit logging, firewall rules. Development: C, Python, TypeScript, React, React Native, Node.js, SQL" src="./assets/toolbox-light.svg" width="100%">
+  <img alt="Cloud and tools: Microsoft Azure, Bicep, Git, GitHub Actions. Development: Java, object-oriented programming, REST API design, software testing" src="./assets/toolbox-light.svg" width="100%">
 </picture>
 
 ### Education
@@ -39,4 +39,4 @@ I've worked on [StaffLy](https://schools.missionlogs.com) and [Shadan Office](ht
 
 ### Around campus
 
-Technical Head of IEEE CIS MJCET, where I lead a team of 14. Previously a Cloud Core member of Google Developer Groups on Campus MJCET.
+Technical Head of IEEE CIS MJCET, where I lead a team of 14. Previously a Cloud Core Member of Google Developer Groups on Campus MJCET.

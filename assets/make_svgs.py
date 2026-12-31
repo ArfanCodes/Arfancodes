@@ -25,8 +25,8 @@ def svg(w, h, label, style, body):
 
 # ---------------------------------------------------------------- header
 LINES = [
-    "Full stack developer. TypeScript, Python, React, Azure",
-    "Worked on StaffLy and Shadan Office, both in daily use",
+    "Product developer. Java, Microsoft Azure",
+    "Working on StaffLy and Shadan Office, both in daily use",
     "Four hackathon podiums. Final year IT at MJCET, Hyderabad",
 ]
 CYCLE = 12
@@ -124,18 +124,18 @@ GLYPHS = {
 }
 
 CARDS_ALL = [
-    dict(slug="lavan-mitra", glyph="seedling", award="3rd place, DATANYX'26", name="Lavan Mitra",
+    dict(slug="lavan-mitra", glyph="seedling", award="3rd place, DataNyx 2026", name="Lavan Mitra",
          desc=["Voice-first crop advice for salt-affected farms,", "in 11 Indian languages, with ML yield estimates"],
-         stack="Python · scikit-learn · Sarvam AI · Azure"),
-    dict(slug="staffly", glyph="clock", award="In production", name="StaffLy",
+         stack="Team lead · Built in 24 hours"),
+    dict(slug="staffly", glyph="clock", award="In daily use", name="StaffLy",
          desc=["Attendance and leave for schools and colleges,", "running daily on biometric devices"],
-         stack="TypeScript · React · Node · Azure SQL"),
+         stack="Requirements · Design · Testing · Azure"),
     dict(slug="peso", glyph="chart", award="2nd place, DataNyx 2025", name="Peso",
          desc=["Personal finance app with AI risk scores", "and budget predictions from spending"],
-         stack="React Native · Expo · Supabase · Prisma"),
+         stack="App developer · Built in 24 hours"),
     dict(slug="shadan-office", glyph="doc", award="In daily use", name="Shadan Office",
          desc=["Office system for a women's degree college:", "admissions, fees, results, certificates, NAAC"],
-         stack="TypeScript · React · Electron · Azure SQL"),
+         stack="Requirements · Design · Testing · Going live"),
 ]
 ORDER = ["lavan-mitra", "staffly", "shadan-office", "peso"]
 CARDS = sorted(CARDS_ALL, key=lambda c: ORDER.index(c["slug"]))
@@ -190,8 +190,8 @@ def card(c, t):
 
 # ---------------------------------------------------------------- toolbox
 STACK = [
-    ("Cloud security", ["Azure", "Bicep IaC", "GitHub Actions", "RBAC", "JWT auth", "Audit logging", "Firewall rules"]),
-    ("Development", ["C", "Python", "TypeScript", "React", "React Native", "Node.js", "SQL"]),
+    ("Cloud and tools", ["Microsoft Azure", "Bicep", "Git", "GitHub Actions"]),
+    ("Development", ["Java", "Object-oriented programming", "REST API design", "Software testing"]),
 ]
 
 
@@ -226,7 +226,7 @@ WINS = [
     ("Envisage", "IEEE CIS", "Jul 2025", "SwiftBytes", 2),
     ("DataNyx", "AWS Cloud Club", "Nov 2025", "Peso", 2),
     ("HackPrix Season 3", "Lords Institute (LIET)", "Jun 2026", "", 2),
-    ("DATANYX'26", "MJCET", "Nov 2026", "Lavan Mitra", 3),
+    ("DataNyx", "MJCET", "Nov 2026", "Lavan Mitra", 3),
 ]
 
 
